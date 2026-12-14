@@ -1,16 +1,31 @@
-PHI_DONG_GOI=0
-mon=[
-    {"ma":"MO1","ten":"Bánh mì","gia":15000,"con_lai":10},
-    {"ma":"MO2","ten":"Cơm gà","gia":35000,"con_lai":5},
-    {"ma":"MO3","ten":"Trà đá","gia":5000,"con_lai":20},
+PHI_DONG_GOI = 8000
+
+mon = [
+    {"ma": "M01", "ten": "Bánh mì", "gia": 15000, "con_lai": 10},
+    {"ma": "M02", "ten": "Cơm gà", "gia": 35000, "con_lai": 5},
+    {"ma": "M03", "ten": "Trà đá", "gia": 5000, "con_lai": 20},
 ]
-gio_hang=()
-def them_vao_gio(ma_mon,so_luong):
+
+gio_hang = {}  # mã món -> số lượng trong giỏ
+
+
+def _tim_mon(ma_mon):
+    for item in mon:
+        if item["ma"] == ma_mon:
+            return item
+    return None
+
+
+def them_vao_gio(ma_mon, so_luong):
     pass
+
+
 def xem_gio_hang():
     pass
+
+
 def thanh_toan(tien_khach_dua):
     pass
 
-if __name__=="__main__" :
+if __name__ == "__main__":
     print("Đặt món căn tin")
